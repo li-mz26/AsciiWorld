@@ -1,0 +1,10 @@
+[package]
+name = "ascii_world"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cursive = { version = "0.18", default-features = false, features = ["pancurses-backend"] }
+
+[target.'cfg(not(target_os = "windows"))'.dependencies]
+pancurses = "0.17"
